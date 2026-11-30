@@ -1,25 +1,27 @@
 {
   "familyName": "Nagarakanti",
+  "nextPersonId": "p0033",
   "familyTree": {
-    "id": "patriarch-1",
+    "id": "p0001",
     "name": "N P Rangiah Shetty",
     "role": "Patriarch",
     "gender": "male",
     "spouse": {
-      "id": "matriarch-1",
+      "id": "p0002",
       "name": "N Varalakshamma",
       "role": "Matriarch",
       "gender": "female"
     },
+    "anniversary": "",
     "description": "Patriarch of the Nagarakanti family",
     "children": [
       {
-        "id": "son-1",
+        "id": "p0003",
         "name": "N Ranganath Gupta",
         "role": "1st Son",
         "gender": "male",
         "spouse": {
-          "id": "wife-1",
+          "id": "p0004",
           "name": "N Sathyavathi",
           "role": "Wife",
           "gender": "female"
@@ -27,14 +29,14 @@
         "description": "First son of N P Rangiah Shetty and N Varalakshamma",
         "children": [
           {
-            "id": "granddaughter-1",
+            "id": "p0017",
             "name": "Kiranmai Ragalatha",
             "role": "1st Daughter",
             "gender": "female",
             "description": "First daughter of N Ranganath Gupta and N Sathyavathi"
           },
           {
-            "id": "grandson-1",
+            "id": "p0018",
             "name": "Rajeev Chandra",
             "role": "1st Son",
             "gender": "male",
@@ -43,12 +45,12 @@
         ]
       },
       {
-        "id": "son-2",
+        "id": "p0005",
         "name": "N Rama Krishna",
         "role": "2nd Son",
         "gender": "male",
         "spouse": {
-          "id": "wife-2",
+          "id": "p0006",
           "name": "Kalpana",
           "role": "Wife",
           "gender": "female"
@@ -56,14 +58,14 @@
         "description": "Second son of N P Rangiah Shetty and N Varalakshamma",
         "children": [
           {
-            "id": "granddaughter-2",
+            "id": "p0019",
             "name": "Nilima Dhavala",
             "role": "1st Daughter",
             "gender": "female",
             "description": "First daughter of N Rama Krishna and Kalpana"
           },
           {
-            "id": "granddaughter-3",
+            "id": "p0020",
             "name": "Rakhi",
             "role": "2nd Daughter",
             "gender": "female",
@@ -72,12 +74,12 @@
         ]
       },
       {
-        "id": "son-3",
+        "id": "p0007",
         "name": "N Ravindranath",
         "role": "3rd Son",
         "gender": "male",
         "spouse": {
-          "id": "wife-3",
+          "id": "p0008",
           "name": "N Vani Ravindra",
           "role": "Wife",
           "gender": "female"
@@ -85,14 +87,14 @@
         "description": "Third son of N P Rangiah Shetty and N Varalakshamma",
         "children": [
           {
-            "id": "granddaughter-4",
+            "id": "p0021",
             "name": "Mylavaram Srujana",
             "role": "1st Daughter",
             "gender": "female",
             "description": "First daughter of N Ravindranath and N Vani Ravindra"
           },
           {
-            "id": "granddaughter-5",
+            "id": "p0022",
             "name": "Sumitha",
             "role": "2nd Daughter",
             "gender": "female",
@@ -101,12 +103,12 @@
         ]
       },
       {
-        "id": "daughter-1",
+        "id": "p0009",
         "name": "Rajeshwari",
         "role": "1st Daughter",
         "gender": "female",
         "spouse": {
-          "id": "husband-1",
+          "id": "p0010",
           "name": "G Ramachandra",
           "role": "Husband",
           "gender": "male"
@@ -114,14 +116,14 @@
         "description": "First daughter of N P Rangiah Shetty and N Varalakshamma",
         "children": [
           {
-            "id": "grandson-2",
+            "id": "p0023",
             "name": "G Harsha",
             "role": "1st Son",
             "gender": "male",
             "description": "Son of Rajeshwari and G Ramachandra"
           },
           {
-            "id": "granddaughter-6",
+            "id": "p0024",
             "name": "G Kavya",
             "role": "1st Daughter",
             "gender": "female",
@@ -130,12 +132,12 @@
         ]
       },
       {
-        "id": "daughter-2",
+        "id": "p0011",
         "name": "Radha",
         "role": "2nd Daughter",
         "gender": "female",
         "spouse": {
-          "id": "husband-2",
+          "id": "p0012",
           "name": "Harapanahalli Krishna Murthy",
           "role": "Husband",
           "gender": "male"
@@ -143,14 +145,14 @@
         "description": "Second daughter of N P Rangiah Shetty and N Varalakshamma",
         "children": [
           {
-            "id": "granddaughter-7",
+            "id": "p0025",
             "name": "Aishwaraya Harapanahalli",
             "role": "1st Daughter",
             "gender": "female",
             "description": "Daughter of Radha and Harapanahalli Krishna Murthy"
           },
           {
-            "id": "granddaughter-8",
+            "id": "p0026",
             "name": "Supraja Harapanahalli",
             "role": "2nd Daughter",
             "gender": "female",
@@ -159,12 +161,12 @@
         ]
       },
       {
-        "id": "son-4",
+        "id": "p0013",
         "name": "N Raghuram",
         "role": "4th Son",
         "gender": "male",
         "spouse": {
-          "id": "wife-4",
+          "id": "p0014",
           "name": "N Usha Raghuram",
           "role": "Wife",
           "gender": "female"
@@ -172,20 +174,21 @@
         "description": "Fourth son of N P Rangiah Shetty and N Varalakshamma",
         "children": [
           {
-            "id": "grandson-3",
+            "id": "p0027",
             "name": "N Sai Prem",
             "role": "1st Son",
             "gender": "male",
             "spouse": {
-              "id": "wife-5",
+              "id": "p0028",
               "name": "A Sai Harshitha",
               "role": "Wife",
               "gender": "female"
             },
+            "anniversary": "2021-08-20",
             "description": "Son of N Raghuram and N Usha Raghuram",
             "children": [
               {
-                "id": "great-grandson-1",
+                "id": "p0032",
                 "name": "Aditya Ram",
                 "role": "1st Son",
                 "gender": "male",
@@ -194,7 +197,7 @@
             ]
           },
           {
-            "id": "grandson-4",
+            "id": "p0029",
             "name": "N Vivek",
             "role": "2nd Son",
             "gender": "male",
@@ -203,12 +206,12 @@
         ]
       },
       {
-        "id": "son-5",
+        "id": "p0015",
         "name": "N Raja Shekar",
         "role": "5th Son",
         "gender": "male",
         "spouse": {
-          "id": "wife-6",
+          "id": "p0016",
           "name": "N Sreedevi",
           "role": "Wife",
           "gender": "female"
@@ -216,14 +219,14 @@
         "description": "Fifth son of N P Rangiah Shetty and N Varalakshamma",
         "children": [
           {
-            "id": "granddaughter-9",
+            "id": "p0030",
             "name": "N Harika",
             "role": "1st Daughter",
             "gender": "female",
             "description": "Daughter of N Raja Shekar and N Sreedevi"
           },
           {
-            "id": "grandson-5",
+            "id": "p0031",
             "name": "N Rahul Shekar",
             "role": "1st Son",
             "gender": "male",

@@ -1,0 +1,16 @@
+{
+  "p0027": {
+    "dateOfBirth": "1994-12-07",
+    "photo": "assets/photos/p0027-n-sai-prem.jpg",
+    "socialLinks": {
+      "LinkedIn": "https://www.linkedin.com/in/nagarakantisaiprem/",
+      "Facebook": "https://www.facebook.com/nagarakanti.saiprem"
+    }
+  },
+  "p0029": {
+    "dateOfBirth": "",
+    "description": "",
+    "photo": "",
+    "socialLinks": {}
+  }
+}
