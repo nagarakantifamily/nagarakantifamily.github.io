@@ -59,3 +59,12 @@ dt { font-weight:700 } dd { margin:0 0 .6rem }
     .children { flex-direction:column; align-items:stretch; margin:.9rem 0 0 .7rem; gap:1rem }
     .branch { align-self:flex-start; margin-left:1rem }
 }
+@media (orientation:landscape) and (max-height:540px) and (max-width:1024px) {
+    main { display:block; height:auto }
+    main > section { display:block }
+    header { padding-block:clamp(.5rem,1.3vw,1rem) }
+    header h1 { font-size:clamp(1.5rem,3vw,2rem); margin-block:.3rem }
+    header p { margin-block:.3rem }
+    .toolbar { padding-block:.35rem }
+    #viewport { overflow-x:auto; min-height:100vh; min-height:100dvh }
+}

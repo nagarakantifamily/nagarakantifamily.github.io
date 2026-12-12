@@ -88,9 +88,12 @@ If adopted, import the existing records once. Then edit **only the workbook**. O
 
 ## Current site behavior
 
+On each page load, the browser requests fresh tree and profile JSON; data-only edits need just a refresh. When changing `tree.js` or `tree.css`, increment that file's `?v=` number in `index.html` and publish both files together so visitors get the updated asset.
+
 1. The tree loads permanent IDs from `family-data.json`; it does not generate them when rendering.
 2. Each card opens its own profile by ID. A description in `data/profiles.json` overrides the existing tree description. Escape or Close dismisses the profile.
 3. The overview shows the founding couple, their children and listed partners. Open individual branches or expand all. The tree switches from generation rows to a vertical outline at 700 pixels, preserving branch state.
+4. On short phone landscape displays, the header is compact. Swipe up to scroll the header and toolbar out of view, then swipe sideways within the tree to see branches that extend beyond the screen.
 
 ### Connector design and acceptance check
 

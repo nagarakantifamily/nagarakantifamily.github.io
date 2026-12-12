@@ -183,7 +183,7 @@ function drawLines() {
     path.setAttribute('d', paths.join(' ')); lines.replaceChildren(path);
 }
 async function load(url) {
-    const response = await fetch(url);
+    const response = await fetch(url, { cache: 'no-store' });
     if (!response.ok) throw new Error(`Could not load ${url}`);
     return response.json();
 }

@@ -1,6 +1,6 @@
 {
   "familyName": "Nagarakanti",
-  "nextPersonId": "p0033",
+  "nextPersonId": "p0036",
   "familyTree": {
     "id": "p0001",
     "name": "N P Rangiah Shetty",
@@ -51,10 +51,11 @@
         "gender": "male",
         "spouse": {
           "id": "p0006",
-          "name": "Kalpana",
+          "name": "N Kalpana",
           "role": "Wife",
           "gender": "female"
         },
+        "anniversary": "1978-06-17",
         "description": "Second son of N P Rangiah Shetty and N Varalakshamma",
         "children": [
           {
@@ -62,14 +63,35 @@
             "name": "Nilima Dhavala",
             "role": "1st Daughter",
             "gender": "female",
-            "description": "First daughter of N Rama Krishna and Kalpana"
+            "description": "First daughter of N Rama Krishna and N Kalpana",
+            "spouse": {
+              "id": "p0033",
+              "name": "Sridhar Dhavala",
+              "role": "Husband",
+              "gender": "male"
+            },
+            "anniversary": "2001-01-27",
+            "children": [
+              {
+                "id": "p0034",
+                "name": "Yamini Dhavala",
+                "role": "1st Daughter",
+                "gender": "female"
+              },
+              {
+                "id": "p0035",
+                "name": "Tanvi Dhavala",
+                "role": "2nd Daughter",
+                "gender": "female"
+              }
+            ]
           },
           {
             "id": "p0020",
             "name": "Rakhi",
             "role": "2nd Daughter",
             "gender": "female",
-            "description": "Second daughter of N Rama Krishna and Kalpana"
+            "description": "Second daughter of N Rama Krishna and N Kalpana"
           }
         ]
       },
