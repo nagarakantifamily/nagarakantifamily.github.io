@@ -1,6 +1,6 @@
 {
   "familyName": "Nagarakanti",
-  "nextPersonId": "p0036",
+  "nextPersonId": "p0042",
   "familyTree": {
     "id": "p0001",
     "name": "N P Rangiah Shetty",
@@ -22,25 +22,35 @@
         "gender": "male",
         "spouse": {
           "id": "p0004",
-          "name": "N Sathyavathi",
+          "name": "N Satyavathi",
           "role": "Wife",
           "gender": "female"
         },
+        "anniversary": "1978-05-19",
         "description": "First son of N P Rangiah Shetty and N Varalakshamma",
         "children": [
           {
             "id": "p0017",
-            "name": "Kiranmai Ragalatha",
+            "name": "N. Kiranmai Ragalatha",
             "role": "1st Daughter",
             "gender": "female",
-            "description": "First daughter of N Ranganath Gupta and N Sathyavathi"
+            "description": "First daughter of N Ranganath Gupta and N Satyavathi",
+            "spouse": {
+              "id": "p0038",
+              "name": "Sure Jayakishore"
+            },
+            "anniversary": "2003-05-25",
+            "children": [
+              { "id": "p0039", "name": "Akshita Sure", "role": "Eldest child" },
+              { "id": "p0040", "name": "Akshara Sure", "role": "Younger child" }
+            ]
           },
           {
             "id": "p0018",
             "name": "Rajeev Chandra",
             "role": "1st Son",
             "gender": "male",
-            "description": "First son of N Ranganath Gupta and N Sathyavathi"
+            "description": "First son of N Ranganath Gupta and N Satyavathi"
           }
         ]
       },
@@ -193,6 +203,7 @@
           "role": "Wife",
           "gender": "female"
         },
+        "anniversary": "1989-11-01",
         "description": "Fourth son of N P Rangiah Shetty and N Varalakshamma",
         "children": [
           {
@@ -211,7 +222,7 @@
             "children": [
               {
                 "id": "p0032",
-                "name": "Aditya Ram",
+                "name": "N Aditya Ram",
                 "role": "1st Son",
                 "gender": "male",
                 "description": "Son of N Sai Prem and A Sai Harshitha"
@@ -223,36 +234,53 @@
             "name": "N Vivek",
             "role": "2nd Son",
             "gender": "male",
-            "description": "Second son of N Raghuram and N Usha Raghuram"
+            "description": "Second son of N Raghuram and N Usha Raghuram",
+            "spouse": {
+              "id": "p0041",
+              "name": "U Padmini"
+            },
+            "anniversary": "2025-06-05"
           }
         ]
       },
       {
         "id": "p0015",
-        "name": "N Raja Shekar",
+        "name": "N Raja sekhar",
         "role": "5th Son",
         "gender": "male",
         "spouse": {
           "id": "p0016",
-          "name": "N Sreedevi",
+          "name": "N Sree Devi",
           "role": "Wife",
           "gender": "female"
         },
+        "anniversary": "1992-09-05",
         "description": "Fifth son of N P Rangiah Shetty and N Varalakshamma",
         "children": [
           {
             "id": "p0030",
-            "name": "N Harika",
+            "name": "N Sai Harika",
             "role": "1st Daughter",
             "gender": "female",
-            "description": "Daughter of N Raja Shekar and N Sreedevi"
+            "description": "Daughter of N Raja sekhar and N Sree Devi",
+            "spouse": {
+              "id": "p0036",
+              "name": "Thayi Karthik"
+            },
+            "anniversary": "2019-11-07",
+            "children": [
+              {
+                "id": "p0037",
+                "name": "Thayi Diya Karthik"
+              }
+            ]
           },
           {
             "id": "p0031",
-            "name": "N Rahul Shekar",
+            "name": "N Rahul Sekhar",
             "role": "1st Son",
             "gender": "male",
-            "description": "Son of N Raja Shekar and N Sreedevi"
+            "description": "Son of N Raja sekhar and N Sree Devi"
           }
         ]
       }
