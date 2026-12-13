@@ -20,8 +20,8 @@
   "p0028": { "dateOfBirth": "1995-04-13", "photo": "assets/photos/p0028-a-sai-harshitha.jpg" },
   "p0029": {
     "dateOfBirth": "1997-03-08",
-    "description": "",
-    "photo": "",
+    "description": "Civil Engineer, currently working in Anantapur.",
+    "photo": "assets/photos/p0029-n-vivek.jpg",
     "socialLinks": {}
   },
   "p0030": { "dateOfBirth": "1994-08-07" },
@@ -35,5 +35,5 @@
   "p0038": { "dateOfBirth": "1976-04-20" },
   "p0039": { "dateOfBirth": "2005-10-28" },
   "p0040": { "dateOfBirth": "2009-05-05" },
-  "p0041": { "dateOfBirth": "1997-07-20" }
+  "p0041": { "dateOfBirth": "1997-07-20", "photo": "assets/photos/p0041-v-padmini.jpg" }
 }

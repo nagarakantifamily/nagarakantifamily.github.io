@@ -127,6 +127,21 @@ Example entry for `data/profiles.json` (fictional ID and values):
 - Keep the tree card compact: a small portrait beside the name, or initials if no photo is available. Clicking or tapping the card opens the larger portrait above that person's details. Omit missing fields; someone without a profile still gets a usable card.
 - On a public site, opening a profile is not an access restriction. Publish photos and exact dates of birth only with permission; leaving them out is fine. Strip photo location metadata before uploading.
 
+## Under discussion (not implemented)
+
+### Remembering family members
+
+- Keep the person's name, portrait, relationships and place in the tree unchanged. Only mark a passing when the family confirms it. Let the family choose whether the profile says “In loving memory.”
+- Preserve the birth date. If the necessary dates are known and approved for publication, show completed years at passing (“Lived to age 78”) rather than a current age. Otherwise show the known birth information without an age. Do not put private dates in the public JSON.
+- Preserve the couple's wedding date and heart. Freeze years together at the first partner's passing in both profiles; if that duration is uncertain, show only the wedding date. The surviving partner's own age continues normally.
+
+### Upcoming birthdays and anniversaries
+
+- Suggested placement: a small “Coming up” block with the people and generation counts, rather than beside the family title. Use the same row when there is room; stack the events below the counts on phones so the tree controls remain easy to reach.
+- Show the nearest eligible birthday and the nearest eligible wedding anniversary, each with the name or couple and the month and year of its **next occurrence**, not the original birth or wedding year. Put the sooner event first. For example: “Next birthday: [name] · January 2027.”
+- Use the visitor's local date and the full recorded month and day to find each next occurrence. Include today, roll past dates into next year, and list all ties rather than choosing a relative arbitrarily. Omit a category when it has no eligible dates.
+- Suggested default: leave confirmed deceased relatives and couples where either partner has passed out of celebration reminders, while retaining their historical dates in their profiles. Revisit with the family whether to offer separate remembrances and whether showing the day would make reminders more useful than month and year alone.
+
 ## Publishing and next decisions
 
 - For a branch-based GitHub Pages site, place the site files in the publishing branch, then choose **Settings → Pages → Deploy from a branch → that branch → / (root)**. GitHub provides the site URL there. Only publish family details intended for the site's audience; the JSON is downloadable even if a branch is collapsed.
